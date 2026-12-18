@@ -69,7 +69,7 @@ Patents and Software
 
 8 &ensp;Bo Wang, **<u>Dongyang Huang</u>**, Wentan Jiao, Weiguang Yang, Yadong Qiao, Yafei Shi, Xinlei Zhang. A MWCNT-rGO-PDMS composite film and its preparation method and application ([Link](https://dongyanghuang.github.io/images/patent4.jpg)). China. 202611355199.9.
 
-9 &ensp;Xinlei Zhang, **<u>Dongyang Huang</u>**. Sleep Movement Monitoring Sensor Signal Recognition and Analysis System V1.0. China.
+9 &ensp;Xinlei Zhang, **<u>Dongyang Huang</u>**. Sleep Movement Monitoring Sensor Signal Recognition and Analysis System V1.0 ([Link](https://dongyanghuang.github.io/images/software4.jpg)). China. 2026SR1351170.
 
 Reviewer Activities
 ------
