@@ -14,7 +14,7 @@ I graduated from **Northwest A&F University** (Project 985) with a B.Eng. degree
 
 My research interest is smart materials data-driven research, including electrorheological elastomer, electrorheological fluid, dielectric elastomer, piezoresistive materials, smart materials database and materials data mining.
 
-**Citations** = [160](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en) &ensp; **h-index** = [5](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en) &ensp; **i10-index** = [3](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en)
+**Citations** = [162](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en) &ensp; **h-index** = [5](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en) &ensp; **i10-index** = [3](https://scholar.google.com/citations?user=2MzGV54AAAAJ&hl=en)
 
 
 Education
@@ -45,11 +45,11 @@ Publications
 
 9 &ensp;Weiguang Yang, **<u>Dongyang Huang</u>**, Yadong Qiao, Yafei Shi, Wentan Jiao, Bo Wang\*. Double active layers IZO:P/IZTO:Mo thin film transistor ([Link](https://doi.org/10.1016/j.sse.2026.109432)). ***Solid-State Electronics***. 2026, 239: 109432.
 
-10 &ensp;Peirong Liu, Hanyu Xu, **<u>Dongyang Huang</u>**, Lihai Jiang, Chang Xue, Mengying Zhang, Bingpu Zhou, Jinbo Wu\*. Eco-Friendly Inkjet-Printed CsPbBr3 Quantum Dot Photodetectors via Ligand Engineering. ***Droplet*** (Under Review).
+10 &ensp;Peirong Liu, Hanyu Xu, **<u>Dongyang Huang</u>**, Lihai Jiang, Chang Xue, Mengying Zhang, Bingpu Zhou, Jinbo Wu\*. Eco-Friendly Inkjet-Printed CsPbBr3 Quantum Dot Photodetectors via Ligand Engineering. ***Droplet*** (Accepted).
 
 11 &ensp;Lihai Jiang, Shuanglin Zhang, Hanyu Xu, **<u>Dongyang Huang</u>**, Yubing Han\*, Mengying Zhang, Jinbo Wu\*. Electrorheological Effect-Enhanced Mechanoluminescent Performance of CaZnOS:Mn²⁺ and Anticounterfeiting Applications. ***Advanced Materials Technologies*** (Accepted).
 
-12 &ensp;Yadong Qiao, Niu Huo, Weiguang Yang, **<u>Dongyang Huang</u>**, Yafei Shi, Wentan Jiao, Bo Wang\*. Modulating exciton states and photoluminescence of monolayer MoS2 through interfacial charge transfer at metal van der Waals contacts. ***Physica Scripta*** (Accepted).
+12 &ensp;Yadong Qiao, Niu Huo, Weiguang Yang, **<u>Dongyang Huang</u>**, Yafei Shi, Wentan Jiao, Bo Wang\* ([Link](https://iopscience.iop.org/article/10.1088/1402-4896/aed319)). Modulating exciton states and photoluminescence of monolayer MoS2 through interfacial charge transfer at metal van der Waals contacts. ***Physica Scripta***. 2027, 102.
 
 13 &ensp;**<u>Huang Dong-Yang</u>**. Mozi's Contribution to Physics ([Link](https://link.cnki.net/doi/10.16104/j.issn.1673-1891.2016.01.008)). ***Journal of Xichang University*** *(Natural Science Edition)*. 2016, 30 (01): 26-29.
 
