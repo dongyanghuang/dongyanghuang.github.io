@@ -49,7 +49,7 @@ Publications
 
 11 &ensp;Lihai Jiang, Shuanglin Zhang, Hanyu Xu, **<u>Dongyang Huang</u>**, Yubing Han\*, Mengying Zhang, Jinbo Wu\*. Electrorheological Effect-Enhanced Mechanoluminescent Performance of CaZnOS:Mn²⁺ and Anticounterfeiting Applications. ***Advanced Materials Technologies*** (Accepted).
 
-12 &ensp;Yadong Qiao, Niu Huo, Weiguang Yang, **<u>Dongyang Huang</u>**, Yafei Shi, Wentan Jiao, Bo Wang\*. Modulating exciton states and photoluminescence of monolayer MoS2 through interfacial charge transfer at metal van der Waals contacts ([Link](https://iopscience.iop.org/article/10.1088/1402-4896/aed319)). ***Physica Scripta***. 2027, 102.
+12 &ensp;Yadong Qiao, Niu Huo, Weiguang Yang, **<u>Dongyang Huang</u>**, Yafei Shi, Wentan Jiao, Bo Wang\*. Modulating exciton states and photoluminescence of monolayer MoS₂ through interfacial charge transfer at metal van der Waals contacts ([Link](https://iopscience.iop.org/article/10.1088/1402-4896/aed319)). ***Physica Scripta***. 2027, 102.
 
 13 &ensp;**<u>Huang Dong-Yang</u>**. Mozi's Contribution to Physics ([Link](https://link.cnki.net/doi/10.16104/j.issn.1673-1891.2016.01.008)). ***Journal of Xichang University*** *(Natural Science Edition)*. 2016, 30 (01): 26-29.
 
